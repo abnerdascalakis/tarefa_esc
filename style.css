@@ -1,0 +1,18 @@
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+padding: 40px;
+}
+.cta-button {
+padding: 12px 24px;
+border: none;
+cursor: pointer; 
+font-size: 16px;
+color: white;
+background: #800080
+}
+
+.cta-button:hover {
+background: #a64ca6;
+transition: 0.3s;
+}
